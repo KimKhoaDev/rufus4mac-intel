@@ -16,7 +16,6 @@ on:
           - x86_64
           - arm64
 
-# Default to read-only. The release job grants write access separately.
 permissions:
   contents: read
 
@@ -28,7 +27,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          # Avoid leaving the token available to build scripts.
           persist-credentials: false
 
       - name: Select Xcode
@@ -74,12 +72,11 @@ jobs:
 
           WIMLIB="$BREW_PREFIX/bin/wimlib-imagex"
           lipo -info "$WIMLIB"
-          lipo -verify_arch "$ARCH" "$WIMLIB"
+          lipo "$WIMLIB" -verify_arch "$ARCH"
 
       - name: Build and package DMG
         env:
           ARCH: ${{ github.event.inputs.arch || 'x86_64' }}
-          # Don't expose signing secrets to pull-request builds.
           CODE_SIGN_IDENTITY: ${{ github.event_name != 'pull_request' && secrets.CODE_SIGN_IDENTITY || '' }}
           NOTARY_PROFILE: ${{ github.event_name != 'pull_request' && secrets.NOTARY_PROFILE || '' }}
         run: bash scripts/build-dmg.sh
