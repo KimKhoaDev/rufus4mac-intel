@@ -22,7 +22,7 @@ permissions:
 jobs:
   build:
     name: Build (${{ github.event.inputs.arch || 'x86_64' }})
-    runs-on: macos-13
+    runs-on: macos-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
