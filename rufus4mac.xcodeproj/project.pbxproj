@@ -1,0 +1,472 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0BDECFE0DCD81BA07D3A314A /* DiskListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BF079F0C6B1EA348EFE2FAC /* DiskListViewModel.swift */; };
+		23953896DE9F8D7AF8BEC472 /* ImageSelection.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4035948535B6A00E87094F5 /* ImageSelection.swift */; };
+		29C418BD19C71E3375EFED17 /* DriverLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 734A2490195341BCB9692A52 /* DriverLibrary.swift */; };
+		2BDC0CD683A1C55E33D7FE4F /* WindowsMedia in Frameworks */ = {isa = PBXBuildFile; productRef = 6D2D3E7972AE7DC5A3DC7FA7 /* WindowsMedia */; };
+		336822C5D4BC5FC506FF482D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9283A090DED74921A5C9759 /* ContentView.swift */; };
+		36D23CEE2A232F72835B0855 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 005D6C3078D122276B01989C /* InfoPlist.strings */; };
+		3D68279071F8AC8F3843B01D /* WindowsWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = E02135202D237D0CE1790F36 /* WindowsWriter.swift */; };
+		437F9CBB5784262118433CFC /* SystemTools in Frameworks */ = {isa = PBXBuildFile; productRef = 78BACFE709A15BD8C298B6B5 /* SystemTools */; };
+		5603028425CC2DC993702258 /* Localization in Frameworks */ = {isa = PBXBuildFile; productRef = 17B2EA7FCA450AA10E066B3C /* Localization */; };
+		597DCDB8D9A2A22A2C11B314 /* WorkflowToolsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0D04BBC96A83F769BE7CD4E /* WorkflowToolsView.swift */; };
+		5EA4D7AC872FBDB6859FC638 /* CatalogLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6E47EECC672F40851481FCD /* CatalogLibrary.swift */; };
+		6D8A00B3C185192FBC2C5F72 /* ChecksumRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00FAC82309A3513379FD118F /* ChecksumRunner.swift */; };
+		6F829950DB82DE9188E4EC4E /* WorkspaceRecords.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53D184E67A8DE5DDEA1EE4F8 /* WorkspaceRecords.swift */; };
+		77E06CA720367CAE36459F3A /* DiskEvents in Frameworks */ = {isa = PBXBuildFile; productRef = B59442352DFE899E606D1A63 /* DiskEvents */; };
+		785611000F55DE33BC3EB410 /* DiskChangeMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36633C17A24DC5F6C5E43E31 /* DiskChangeMonitor.swift */; };
+		7DD62F7A42D10395369844CB /* DiskFormat in Frameworks */ = {isa = PBXBuildFile; productRef = 7DD6ED711198F47A85AC1CD7 /* DiskFormat */; };
+		81C0EC3CA586E54760ABD1F2 /* RufusCore in Frameworks */ = {isa = PBXBuildFile; productRef = DFCC75988298AE57BBFCBCEA /* RufusCore */; };
+		9B179ABDAB26B3D6FE5AE2C3 /* AppLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB80518ADF3B1455690C4672 /* AppLanguage.swift */; };
+		C7FB1424CA852C49E7FDD0C7 /* ElevatedWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD86C0CD50B072BC1B022B81 /* ElevatedWriter.swift */; };
+		DC7D482DC8E5C552311E3E72 /* FormatRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BFC40AE0E9D06D703B8E944 /* FormatRunner.swift */; };
+		DDBB44490A097AE2B92950B2 /* DiskDiscovery in Frameworks */ = {isa = PBXBuildFile; productRef = E37CFE9D0E3F7155A66C3947 /* DiskDiscovery */; };
+		FECB7A625D0C40827702D555 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6FC3B6AE39D7A5B5B76C2AF8 /* Assets.xcassets */; };
+		FFDF8DD1C8CAE69949CA6EC6 /* RufusApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF9FCE7DDBBF38F5573AE573 /* RufusApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00FAC82309A3513379FD118F /* ChecksumRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecksumRunner.swift; sourceTree = "<group>"; };
+		1277C5BA9B941D64D61CA577 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		159736C417976813F7440314 /* rufus4mac */ = {isa = PBXFileReference; lastKnownFileType = folder; name = rufus4mac; path = .; sourceTree = SOURCE_ROOT; };
+		36633C17A24DC5F6C5E43E31 /* DiskChangeMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiskChangeMonitor.swift; sourceTree = "<group>"; };
+		4BFC40AE0E9D06D703B8E944 /* FormatRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormatRunner.swift; sourceTree = "<group>"; };
+		53D184E67A8DE5DDEA1EE4F8 /* WorkspaceRecords.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceRecords.swift; sourceTree = "<group>"; };
+		6B8DC883D71738725D58E059 /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		6FC3B6AE39D7A5B5B76C2AF8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		734A2490195341BCB9692A52 /* DriverLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverLibrary.swift; sourceTree = "<group>"; };
+		7BF079F0C6B1EA348EFE2FAC /* DiskListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiskListViewModel.swift; sourceTree = "<group>"; };
+		8AC33B297CD87E2C146EC15D /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		AB80518ADF3B1455690C4672 /* AppLanguage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLanguage.swift; sourceTree = "<group>"; };
+		B6E47EECC672F40851481FCD /* CatalogLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatalogLibrary.swift; sourceTree = "<group>"; };
+		C4035948535B6A00E87094F5 /* ImageSelection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageSelection.swift; sourceTree = "<group>"; };
+		C5C265CB1D95590D9762302B /* RufusApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RufusApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C9283A090DED74921A5C9759 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		CD86C0CD50B072BC1B022B81 /* ElevatedWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElevatedWriter.swift; sourceTree = "<group>"; };
+		E02135202D237D0CE1790F36 /* WindowsWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowsWriter.swift; sourceTree = "<group>"; };
+		E0D04BBC96A83F769BE7CD4E /* WorkflowToolsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkflowToolsView.swift; sourceTree = "<group>"; };
+		EF9FCE7DDBBF38F5573AE573 /* RufusApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RufusApp.swift; sourceTree = "<group>"; };
+		F88313E953118D651139E993 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F7EA33C757580FE5B2A49591 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				77E06CA720367CAE36459F3A /* DiskEvents in Frameworks */,
+				5603028425CC2DC993702258 /* Localization in Frameworks */,
+				DDBB44490A097AE2B92950B2 /* DiskDiscovery in Frameworks */,
+				81C0EC3CA586E54760ABD1F2 /* RufusCore in Frameworks */,
+				437F9CBB5784262118433CFC /* SystemTools in Frameworks */,
+				2BDC0CD683A1C55E33D7FE4F /* WindowsMedia in Frameworks */,
+				7DD62F7A42D10395369844CB /* DiskFormat in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		464C39B780B70A644584D172 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				159736C417976813F7440314 /* rufus4mac */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		6C5AD5843820AB1B31794F78 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C5C265CB1D95590D9762302B /* RufusApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9CC033DF0A1990B68FDEFCE7 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				005D6C3078D122276B01989C /* InfoPlist.strings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A7DBAEDA55096ECCAB0D97E0 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AB80518ADF3B1455690C4672 /* AppLanguage.swift */,
+				6FC3B6AE39D7A5B5B76C2AF8 /* Assets.xcassets */,
+				B6E47EECC672F40851481FCD /* CatalogLibrary.swift */,
+				00FAC82309A3513379FD118F /* ChecksumRunner.swift */,
+				C9283A090DED74921A5C9759 /* ContentView.swift */,
+				36633C17A24DC5F6C5E43E31 /* DiskChangeMonitor.swift */,
+				7BF079F0C6B1EA348EFE2FAC /* DiskListViewModel.swift */,
+				734A2490195341BCB9692A52 /* DriverLibrary.swift */,
+				CD86C0CD50B072BC1B022B81 /* ElevatedWriter.swift */,
+				4BFC40AE0E9D06D703B8E944 /* FormatRunner.swift */,
+				C4035948535B6A00E87094F5 /* ImageSelection.swift */,
+				EF9FCE7DDBBF38F5573AE573 /* RufusApp.swift */,
+				E02135202D237D0CE1790F36 /* WindowsWriter.swift */,
+				E0D04BBC96A83F769BE7CD4E /* WorkflowToolsView.swift */,
+				53D184E67A8DE5DDEA1EE4F8 /* WorkspaceRecords.swift */,
+				9CC033DF0A1990B68FDEFCE7 /* Resources */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		FAAFC1117E751C7A5FA995A4 = {
+			isa = PBXGroup;
+			children = (
+				A7DBAEDA55096ECCAB0D97E0 /* App */,
+				464C39B780B70A644584D172 /* Packages */,
+				6C5AD5843820AB1B31794F78 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4CA58B66DC00AE7B25CB70D8 /* RufusApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B5C91FF6F54C79FAAB8921C1 /* Build configuration list for PBXNativeTarget "RufusApp" */;
+			buildPhases = (
+				093657A403A11A479D4A5C63 /* Sources */,
+				51E639202020DF192DAA3DF3 /* Resources */,
+				F7EA33C757580FE5B2A49591 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RufusApp;
+			packageProductDependencies = (
+				B59442352DFE899E606D1A63 /* DiskEvents */,
+				17B2EA7FCA450AA10E066B3C /* Localization */,
+				E37CFE9D0E3F7155A66C3947 /* DiskDiscovery */,
+				DFCC75988298AE57BBFCBCEA /* RufusCore */,
+				78BACFE709A15BD8C298B6B5 /* SystemTools */,
+				6D2D3E7972AE7DC5A3DC7FA7 /* WindowsMedia */,
+				7DD6ED711198F47A85AC1CD7 /* DiskFormat */,
+			);
+			productName = RufusApp;
+			productReference = C5C265CB1D95590D9762302B /* RufusApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E494247A98C6F2A77F5081C3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 6CFFFF8DB49AAB8FCD3E0210 /* Build configuration list for PBXProject "rufus4mac" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				es,
+				ja,
+				ko,
+			);
+			mainGroup = FAAFC1117E751C7A5FA995A4;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0FF8A2DDE06624F03FC2E354 /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6C5AD5843820AB1B31794F78 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4CA58B66DC00AE7B25CB70D8 /* RufusApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		51E639202020DF192DAA3DF3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FECB7A625D0C40827702D555 /* Assets.xcassets in Resources */,
+				36D23CEE2A232F72835B0855 /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		093657A403A11A479D4A5C63 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9B179ABDAB26B3D6FE5AE2C3 /* AppLanguage.swift in Sources */,
+				5EA4D7AC872FBDB6859FC638 /* CatalogLibrary.swift in Sources */,
+				6D8A00B3C185192FBC2C5F72 /* ChecksumRunner.swift in Sources */,
+				336822C5D4BC5FC506FF482D /* ContentView.swift in Sources */,
+				785611000F55DE33BC3EB410 /* DiskChangeMonitor.swift in Sources */,
+				0BDECFE0DCD81BA07D3A314A /* DiskListViewModel.swift in Sources */,
+				29C418BD19C71E3375EFED17 /* DriverLibrary.swift in Sources */,
+				C7FB1424CA852C49E7FDD0C7 /* ElevatedWriter.swift in Sources */,
+				DC7D482DC8E5C552311E3E72 /* FormatRunner.swift in Sources */,
+				23953896DE9F8D7AF8BEC472 /* ImageSelection.swift in Sources */,
+				FFDF8DD1C8CAE69949CA6EC6 /* RufusApp.swift in Sources */,
+				3D68279071F8AC8F3843B01D /* WindowsWriter.swift in Sources */,
+				597DCDB8D9A2A22A2C11B314 /* WorkflowToolsView.swift in Sources */,
+				6F829950DB82DE9188E4EC4E /* WorkspaceRecords.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		005D6C3078D122276B01989C /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				8AC33B297CD87E2C146EC15D /* en */,
+				1277C5BA9B941D64D61CA577 /* es */,
+				F88313E953118D651139E993 /* ja */,
+				6B8DC883D71738725D58E059 /* ko */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		5D86656A86589C117D6CBD80 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AC9F6B9F1B656BC2FB48A325 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = NO;
+				INFOPLIST_KEY_NSRemovableVolumesUsageDescription = "rufus4mac writes bootable images to removable USB drives, which requires access to removable volumes.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.6.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.huconn.rufus4mac;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		C9D7CEEFFD1EDC330D513672 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		CDF8E5698FB1889365AB5580 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = NO;
+				INFOPLIST_KEY_NSRemovableVolumesUsageDescription = "rufus4mac writes bootable images to removable USB drives, which requires access to removable volumes.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.6.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.huconn.rufus4mac;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6CFFFF8DB49AAB8FCD3E0210 /* Build configuration list for PBXProject "rufus4mac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5D86656A86589C117D6CBD80 /* Debug */,
+				C9D7CEEFFD1EDC330D513672 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B5C91FF6F54C79FAAB8921C1 /* Build configuration list for PBXNativeTarget "RufusApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CDF8E5698FB1889365AB5580 /* Debug */,
+				AC9F6B9F1B656BC2FB48A325 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		0FF8A2DDE06624F03FC2E354 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		17B2EA7FCA450AA10E066B3C /* Localization */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Localization;
+		};
+		6D2D3E7972AE7DC5A3DC7FA7 /* WindowsMedia */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WindowsMedia;
+		};
+		78BACFE709A15BD8C298B6B5 /* SystemTools */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SystemTools;
+		};
+		7DD6ED711198F47A85AC1CD7 /* DiskFormat */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DiskFormat;
+		};
+		B59442352DFE899E606D1A63 /* DiskEvents */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DiskEvents;
+		};
+		DFCC75988298AE57BBFCBCEA /* RufusCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RufusCore;
+		};
+		E37CFE9D0E3F7155A66C3947 /* DiskDiscovery */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DiskDiscovery;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = E494247A98C6F2A77F5081C3 /* Project object */;
+}

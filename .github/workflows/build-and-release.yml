@@ -1,0 +1,76 @@
+name: Build and Release
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      arch:
+        description: 'Target architecture'
+        required: true
+        default: 'x86_64'
+        type: choice
+        options:
+          - x86_64
+          - arm64
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build (${{ github.event.inputs.arch || 'x86_64' }})
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode_16.4.app/Contents/Developer
+
+      - name: Install dependencies
+        run: |
+          brew update
+          brew install wimlib
+
+      - name: Verify wimlib architecture
+        run: |
+          ARCH="${{ github.event.inputs.arch || 'x86_64' }}"
+          lipo -info "$(brew --prefix)/bin/wimlib-imagex" | tee wimlib-arch.txt
+          lipo "$(brew --prefix)/bin/wimlib-imagex" -verify_arch "$ARCH"
+
+      - name: Build and package DMG
+        env:
+          ARCH: ${{ github.event.inputs.arch || 'x86_64' }}
+          # Forks without a Developer ID cert get ad-hoc signed, non-notarized builds.
+          CODE_SIGN_IDENTITY: ${{ secrets.CODE_SIGN_IDENTITY }}
+          NOTARY_PROFILE: ${{ secrets.NOTARY_PROFILE }}
+        run: bash scripts/build-dmg.sh
+
+      - name: Upload DMG artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: rufus4mac-dmg-${{ github.event.inputs.arch || 'x86_64' }}
+          path: build/rufus4mac-*.dmg
+          if-no-files-found: error
+
+  release:
+    name: Publish GitHub Release
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: macos-15
+    steps:
+      - name: Download DMG artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: rufus4mac-dmg-x86_64
+          path: dist
+
+      - name: Create release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.dmg
+          generate_release_notes: true
+          fail_on_unmatched_files: true
